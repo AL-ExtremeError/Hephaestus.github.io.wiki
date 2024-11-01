@@ -38,6 +38,11 @@ On this page you will find all of the materials along with the associated cost a
   * **Cost:** $16.99 USD
   * **Link:** https://www.amazon.com/dp/B08SMFM3Z6?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
+* **Qty 2** - Tr8x2 Lead Screw with T8 Brass Nut (Acme Thread, 2mm Pitch, 4 Starts, 8mm Lead)
+  * **Length:** 800mm
+  * **Cost:** $32.43 USD
+  * **Link:** https://www.amazon.com/dp/B0B8RHH4JV?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
 * **Qty 1** - 10-Inch x 3/32-Inch x 5/8-Inch Arbor, Metal Cut-Off Blade for Chop Saws, 1-Piece
   * **Cost:** $11.99 USD
   * **Link:** https://www.amazon.com/dp/B0052IP0GO?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
