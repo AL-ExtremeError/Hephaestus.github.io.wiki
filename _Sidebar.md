@@ -2,14 +2,14 @@
 
 **General Information**
 
-[Materials & Cost](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Materials-&-Cost)
+* [Materials & Cost](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Materials-&-Cost)
 
-[Dimensions](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Dimensions)
+* [Dimensions](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Dimensions)
 
 **Files**
 
-[.stl Files](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-.stl-Files)
+* [.stl Files](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-.stl-Files)
 
 **Build Documentation**
 
-[Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Build)
+* [Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Build)
