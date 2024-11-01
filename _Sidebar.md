@@ -12,4 +12,4 @@
 
 **Build Documentation**
 
-[Build]()
+[Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Build)
