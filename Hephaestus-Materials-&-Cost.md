@@ -7,4 +7,13 @@ On this page you will find all of the materials along with the associated cost a
   * **Cost:** $45.99 USD
   * **Link:** https://www.amazon.com/gp/product/B0D89Y7PCV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
 
+* **Qty 16** - 2040 Aluminum Extrusions
+  * **Length:** 600mm
+  * **Cost:** $119.98 USD ($59.99 per pack of 8 x 2)
+  * **Link:** https://www.amazon.com/gp/product/B0CLH4XYBV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
+
+* **Qty 32** - Aluminum Extrusion Hardware Brackets
+  *   * **Cost:** $79.96 USD ($19.99 per pack of 12 x 4)
+  * **Link:** https://www.amazon.com/gp/product/B08D3V648J/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
+
 
