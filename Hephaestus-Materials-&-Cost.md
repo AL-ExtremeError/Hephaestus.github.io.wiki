@@ -18,6 +18,11 @@ On this page you will find all of the materials along with the associated cost a
   * **Cost:** $119.98 USD ($59.99 per pack of 8 x 2)
   * **Link:** https://www.amazon.com/gp/product/B0CLH4XYBV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
 
+* **Qty 2** - 2060 Aluminum Extrusions
+  * **Length:** 300mm
+  * **Cost:** $10.99 USD Each Piece
+  * **Link:** https://www.amazon.com/gp/product/B0D89Y7PCV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
+
 * **Qty 32** - Aluminum Extrusion Hardware Brackets
   *   * **Cost:** $79.96 USD ($19.99 per pack of 12 x 4)
   * **Link:** https://www.amazon.com/gp/product/B08D3V648J/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
@@ -27,6 +32,12 @@ On this page you will find all of the materials along with the associated cost a
   * **Cost:** $107.92 USD ($26.98 per pack of 2 x 4)
   * **Link:** https://www.temu.com/goods_snapshot.html?goods_id=601099626399470&title=Details&_x_sessn_id=k403exv9f5&refer_page_name=goods&refer_page_id=10032_1730492371654_zjbyg2htgj&refer_page_sn=10032
 
+* **Qty 1** - GT2 Timing Belt 6mm Width + 4pcs 20 Teeth 5mm Bore Timing Pulley Wheel + 4pcs Idler
+  * **Length:** 5 Meters
+  * **Width:** 6mm
+  * **Cost:** $16.99 USD
+  * **Link:** https://www.amazon.com/dp/B08SMFM3Z6?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
+2060 Aluminum Extrusion
 
 
