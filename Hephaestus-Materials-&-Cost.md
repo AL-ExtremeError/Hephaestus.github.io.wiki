@@ -21,7 +21,7 @@ On this page you will find all of the materials along with the associated cost a
 * **Qty 2** - 2060 Aluminum Extrusions
   * **Length:** 300mm
   * **Cost:** $10.99 USD Each Piece
-  * **Link:** https://www.amazon.com/gp/product/B0D89Y7PCV/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
+  * **Link:** https://www.amazon.com/dp/B0BZRLP3SR?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
 * **Qty 32** - Aluminum Extrusion Hardware Brackets
   *   * **Cost:** $79.96 USD ($19.99 per pack of 12 x 4)
@@ -38,6 +38,10 @@ On this page you will find all of the materials along with the associated cost a
   * **Cost:** $16.99 USD
   * **Link:** https://www.amazon.com/dp/B08SMFM3Z6?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
-2060 Aluminum Extrusion
+* **Qty 1** - 10-Inch x 3/32-Inch x 5/8-Inch Arbor, Metal Cut-Off Blade for Chop Saws, 1-Piece
+  * **Cost:** $11.99 USD
+  * **Link:** https://www.amazon.com/dp/B0052IP0GO?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+
 
 
