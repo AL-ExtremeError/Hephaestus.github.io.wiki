@@ -4,6 +4,10 @@ On this page you will find all of the materials along with the associated cost a
 
 **Frame:**
 
+* **Qty 2** - Used / Broken Elegoo Neptune 4 Max Printers
+  * **Package:** 2-Pack Fix-up Projects Elegoo Neptune Series
+  * **Link:** https://greatdealsnv.com/products/fdm-fixup-projects ; https://greatdealsnv.com/
+
 * **Qty 4** - 2020 Aluminum Extrusions
   * **Length:** 1220mm
   * **Cost:** $45.99 USD
