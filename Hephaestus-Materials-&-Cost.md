@@ -3,6 +3,6 @@ On this page you will find all of the materials along with the associated cost a
 **Frame:**
 
 * Qty 4 - 2020 Aluminum Extrusions
-* * 1220mm 
+ * 1220mm 
 
 
