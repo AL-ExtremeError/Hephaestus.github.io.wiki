@@ -2,6 +2,8 @@ On this page you will find all of the materials along with the associated cost a
 
 **Please Note:** I am only including the actual amount of what was used. I am not including what additional were purchased due to any mistakes or purchased unnecessarily. 
 
+The below totals: $759.39 USD
+
 **Frame:**
 
 * **Qty 2** - Used / Broken Elegoo Neptune 4 Max Printers
@@ -43,6 +45,26 @@ On this page you will find all of the materials along with the associated cost a
   * **Length:** 800mm
   * **Cost:** $32.43 USD
   * **Link:** https://www.amazon.com/dp/B0B8RHH4JV?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+* **Qty 1** - 200pcs M5 T-Nuts Assortment Kit
+  * **Cost:** $14.59 USD
+  * **Link:** https://www.amazon.com/dp/B09PCZGGX3?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+* **Qty 1** - M6-1 x 10 mm 85pcs Flat Head Hex Socket Cap Screws
+  * **Cost:** $9.99 USD
+  * **Link:** https://www.amazon.com/dp/B0CK1NWBB4?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+* **Qty 1** - 20Pcs T Slot Inside Corner Connector with Screws
+  * **Cost:** $9.59 USD
+  * **Link:** https://www.amazon.com/dp/B09G6LTG7W?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+* **Qty 1** - 5pcs 2GT Idler Pulley 5mm Bore 18mm Dia. Aluminum Timing Belt Toothless for 6mm Width Belt
+  * **Cost:** $9.99 USD
+  * **Link:** https://www.amazon.com/dp/B0CD24G71B?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+* **Qty 1** - 2pcs 2GT Idler Pulley 20 Teeth 4mm Bore 18mm Dia. Aluminum Timing Belt for 6mm Width Belt
+  * **Cost:** $9.99 USD
+  * **Link:** https://www.amazon.com/dp/B0CD25Y89Z?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
 * **Qty 1** - 10-Inch x 3/32-Inch x 5/8-Inch Arbor, Metal Cut-Off Blade for Chop Saws, 1-Piece
   * **Cost:** $11.99 USD
