@@ -22,4 +22,11 @@ On this page you will find all of the materials along with the associated cost a
   *   * **Cost:** $79.96 USD ($19.99 per pack of 12 x 4)
   * **Link:** https://www.amazon.com/gp/product/B08D3V648J/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
 
+* **Qty 4** - (2-Pack)VEVOR Linear Guide Set: SFC20 1000mm W/ SC20 Slide Blocks & Guide Supports
+  * **Length:** 1000mm
+  * **Cost:** $107.92 USD ($26.98 per pack of 2 x 4)
+  * **Link:** https://www.temu.com/goods_snapshot.html?goods_id=601099626399470&title=Details&_x_sessn_id=k403exv9f5&refer_page_name=goods&refer_page_id=10032_1730492371654_zjbyg2htgj&refer_page_sn=10032
+
+
+
 
