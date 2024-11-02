@@ -2,7 +2,9 @@ On this page you will find all of the materials along with the associated cost a
 
 **Please Note:** I am only including the actual amount of what was used. I am not including what additional were purchased due to any mistakes or purchased unnecessarily. 
 
-The below totals: $759.39 USD
+The below totals: 
+* $759.39 USD W/ Printer(s)
+* $501.36 USD W/O Printers(s); If you have one already
 
 **Frame:**
 
