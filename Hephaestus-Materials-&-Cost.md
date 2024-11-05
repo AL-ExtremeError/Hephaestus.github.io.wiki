@@ -1,6 +1,8 @@
 On this page you will find all of the materials along with the associated cost at the time of purchase along with any links to the products from where they were purchased.
 
-**Please Note:** I am only including the actual amount of what was used. I am not including what additional were purchased due to any mistakes or purchased unnecessarily. 
+**Please Note:** 
+
+* **I am only including the materials of what was used. I am not including what additional materials were purchased due to any mistakes or purchased unnecessarily.**
 
 The below totals: 
 * $759.39 USD W/ Printer(s)
@@ -64,14 +66,20 @@ The below totals:
   * **Cost:** $9.99 USD
   * **Link:** https://www.amazon.com/dp/B0CD24G71B?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
-* **Qty 1** - 2pcs 2GT Idler Pulley 20 Teeth 4mm Bore 18mm Dia. Aluminum Timing Belt for 6mm Width Belt
-  * **Cost:** $9.99 USD
-  * **Link:** https://www.amazon.com/dp/B0CD25Y89Z?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
-
-* **Qty 1** - 10-Inch x 3/32-Inch x 5/8-Inch Arbor, Metal Cut-Off Blade for Chop Saws, 1-Piece
+* **Qty 1** - GT2 Idler Pulley 20 Teeth Bore 5mm Width 6mm 20T
   * **Cost:** $11.99 USD
-  * **Link:** https://www.amazon.com/dp/B0052IP0GO?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+  * **Link:** https://www.amazon.com/gp/product/B0CX923N61/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&th=1
 
+* **Qty 1** - GT2 Idler Pulley 20 Teeth Bore 5mm Width 6mm 20T
+  * **Cost:** $11.99 USD
+  * **Link:** https://www.amazon.com/gp/product/B0CX923N61/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&th=1
 
+* **Qty 1** - 50-Pieces 5x25mm Dowel Pin Stainless Steel
+  * **Cost:** $8.99 USD
+  * **Link:** https://www.amazon.com/dp/B07F3TWSBY?ref=ppx_yo2ov_dt_b_fed_asin_title
+
+* **Qty 1** - 4 Pcs LM20LUU Extra Long LM20UU Linear Ball Bearings,20mm Bore
+  * **Cost:** $8.99 USD
+  * **Link:** https://www.amazon.com/dp/B0C4F2LSNM?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
 
