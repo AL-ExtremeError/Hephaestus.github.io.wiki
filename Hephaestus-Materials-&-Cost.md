@@ -16,12 +16,16 @@ The below totals:
 
 ***
 
-## **Frame:**
+## **Printer:**
 
 * **Qty 2** - Used / Broken Elegoo Neptune 4 Max Printers
   * **Package:** 2-Pack Fix-up Projects Elegoo Neptune Series
   * **Cost:** $258.00 USD (Includes Ground Shipping)
   * **Link:** https://greatdealsnv.com/products/fdm-fixup-projects ; https://greatdealsnv.com/
+
+***
+
+## **Frame:**
 
 * **Qty 4** - 2020 Aluminum Extrusions
   * **Length:** 1220mm
