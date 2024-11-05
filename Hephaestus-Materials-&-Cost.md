@@ -1,8 +1,10 @@
-On this page you will find all of the materials along with the associated cost at the time of purchase along with any links to the products from where they were purchased.
+On this page you will find all of the materials along with associated cost at the time of purchase along with any links to the products from where they were purchased. None of the links are affiliated & I am not affiliated with anything. 
 
 **Please Note:** 
 
-* **I am only including the materials of what was used. I am not including what additional materials were purchased due to any mistakes or purchased unnecessarily.**
+* **I am only including the materials of what was used**
+* **I am not including additional materials were purchased due to any mistakes or purchased unnecessarily**
+* **Some materials were purchased in a package that contained more than needed**
 
 The below totals: 
 * $759.39 USD W/ Printer(s)
