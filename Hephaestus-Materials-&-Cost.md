@@ -68,11 +68,7 @@ The below totals:
   * **Cost:** $9.99 USD
   * **Link:** https://www.amazon.com/dp/B0CD24G71B?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
-* **Qty 1** - GT2 Idler Pulley 20 Teeth Bore 5mm Width 6mm 20T
-  * **Cost:** $11.99 USD
-  * **Link:** https://www.amazon.com/gp/product/B0CX923N61/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&th=1
-
-* **Qty 1** - GT2 Idler Pulley 20 Teeth Bore 5mm Width 6mm 20T
+* **Qty 1** - GT2 Idler Pulley 20 Teeth Bore 5mm Width 6mm 20T (10 Pcs)
   * **Cost:** $11.99 USD
   * **Link:** https://www.amazon.com/gp/product/B0CX923N61/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&th=1
 
