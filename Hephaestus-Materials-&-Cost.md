@@ -1,5 +1,7 @@
 On this page you will find all of the materials along with associated cost at the time of purchase along with any links to the products from where they were purchased. None of the links are affiliated & I am not affiliated with anything. 
 
+When clicking on the links below, to avoid navigating away from this page, be sure to use CTRL+click (on Windows and Linux) or CMD+click (on MacOS) in order to open the link in a new tab.
+
 **Please Note:** 
 
 * **I am only including the materials of what was used**
@@ -36,6 +38,22 @@ The below totals:
   *   * **Cost:** $79.96 USD ($19.99 per pack of 12 x 4)
   * **Link:** https://www.amazon.com/gp/product/B08D3V648J/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
 
+**Hardware**
+
+* **Qty 1** - 200pcs M5 T-Nuts Assortment Kit
+  * **Cost:** $14.59 USD
+  * **Link:** https://www.amazon.com/dp/B09PCZGGX3?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+* **Qty 1** - M6-1 x 10 mm 85pcs Flat Head Hex Socket Cap Screws
+  * **Cost:** $9.99 USD
+  * **Link:** https://www.amazon.com/dp/B0CK1NWBB4?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+* **Qty 1** - 20Pcs T Slot Inside Corner Connector with Screws
+  * **Cost:** $9.59 USD
+  * **Link:** https://www.amazon.com/dp/B09G6LTG7W?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
+
+**X,Y,Z Axis Components**
+
 * **Qty 4** - (2-Pack)VEVOR Linear Guide Set: SFC20 1000mm W/ SC20 Slide Blocks & Guide Supports
   * **Length:** 1000mm
   * **Cost:** $107.92 USD ($26.98 per pack of 2 x 4)
@@ -51,18 +69,6 @@ The below totals:
   * **Length:** 800mm
   * **Cost:** $32.43 USD
   * **Link:** https://www.amazon.com/dp/B0B8RHH4JV?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
-
-* **Qty 1** - 200pcs M5 T-Nuts Assortment Kit
-  * **Cost:** $14.59 USD
-  * **Link:** https://www.amazon.com/dp/B09PCZGGX3?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
-
-* **Qty 1** - M6-1 x 10 mm 85pcs Flat Head Hex Socket Cap Screws
-  * **Cost:** $9.99 USD
-  * **Link:** https://www.amazon.com/dp/B0CK1NWBB4?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
-
-* **Qty 1** - 20Pcs T Slot Inside Corner Connector with Screws
-  * **Cost:** $9.59 USD
-  * **Link:** https://www.amazon.com/dp/B09G6LTG7W?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
 * **Qty 1** - 5pcs 2GT Idler Pulley 5mm Bore 18mm Dia. Aluminum Timing Belt Toothless for 6mm Width Belt
   * **Cost:** $9.99 USD
