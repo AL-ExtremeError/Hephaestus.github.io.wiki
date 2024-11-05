@@ -12,7 +12,8 @@ The below totals:
 * $746.39 USD W/ Printer(s)
 * $488.39 USD W/O Printers(s); If you have one already
 
-**Frame:**
+
+## **Frame:**
 
 * **Qty 2** - Used / Broken Elegoo Neptune 4 Max Printers
   * **Package:** 2-Pack Fix-up Projects Elegoo Neptune Series
