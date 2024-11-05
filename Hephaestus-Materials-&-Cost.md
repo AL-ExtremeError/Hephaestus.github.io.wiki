@@ -18,10 +18,6 @@ The below totals:
 
 ## **Frame:**
 
-***
-
-**Frame:**
-
 * **Qty 2** - Used / Broken Elegoo Neptune 4 Max Printers
   * **Package:** 2-Pack Fix-up Projects Elegoo Neptune Series
   * **Cost:** $258.00 USD (Includes Ground Shipping)
@@ -46,7 +42,9 @@ The below totals:
   *   * **Cost:** $79.96 USD ($19.99 per pack of 12 x 4)
   * **Link:** https://www.amazon.com/gp/product/B08D3V648J/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&th=1
 
-**Hardware**
+***
+
+## **Hardware**
 
 * **Qty 1** - 200pcs M5 T-Nuts Assortment Kit
   * **Cost:** $14.59 USD
@@ -60,7 +58,9 @@ The below totals:
   * **Cost:** $9.59 USD
   * **Link:** https://www.amazon.com/dp/B09G6LTG7W?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
-**X,Y,Z Axis Components**
+***
+
+## **X,Y,Z Axis Components**
 
 * **Qty 4** - (2-Pack)VEVOR Linear Guide Set: SFC20 1000mm W/ SC20 Slide Blocks & Guide Supports
   * **Length:** 1000mm
