@@ -1,5 +1,7 @@
 On this page you will find all of the materials along with associated cost at the time of purchase along with any links to the products from where they were purchased. None of the links are affiliated & I am not affiliated with anything. 
 
+***
+
 When clicking on the links below, to avoid navigating away from this page, be sure to use CTRL+click (on Windows and Linux) or CMD+click (on MacOS) in order to open the link in a new tab.
 
 **Please Note:** 
@@ -13,7 +15,7 @@ The below totals:
 * $488.39 USD W/O Printers(s); If you have one already
 
 
-## **Frame:**
+**Frame:**
 
 * **Qty 2** - Used / Broken Elegoo Neptune 4 Max Printers
   * **Package:** 2-Pack Fix-up Projects Elegoo Neptune Series
