@@ -7,8 +7,8 @@ On this page you will find all of the materials along with associated cost at th
 * **Some materials were purchased in a package that contained more than needed**
 
 The below totals: 
-* $759.39 USD W/ Printer(s)
-* $501.36 USD W/O Printers(s); If you have one already
+* $746.39 USD W/ Printer(s)
+* $488.39 USD W/O Printers(s); If you have one already
 
 **Frame:**
 
