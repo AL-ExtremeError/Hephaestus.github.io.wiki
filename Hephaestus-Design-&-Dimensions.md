@@ -25,6 +25,7 @@ Below you will find the Design & Dimensions used for this build.
 
 ## **Dimensions**
 
+![image](https://github.com/user-attachments/assets/2dc9a2c9-9b8c-4b29-bd53-fda1f5c73ba5)
 
 
 
