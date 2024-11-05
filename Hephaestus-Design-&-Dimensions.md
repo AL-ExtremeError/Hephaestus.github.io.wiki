@@ -1,4 +1,4 @@
-Below you will find the Dimensions used for this build. 
+Below you will find the Design & Dimensions used for this build. 
 
 ***
 
