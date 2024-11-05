@@ -10,6 +10,8 @@ Below you will find the Design & Dimensions used for this build.
 
 ## **Design:**
 
+**Images are digital for easier illustration**
+
 ![Diag_Profile](https://github.com/user-attachments/assets/2cfa4401-bad4-4c53-9b58-376f31fbe6f3)
 
 ![Rear](https://github.com/user-attachments/assets/83751ea8-5e22-46e6-9afc-4352f6b2bac1)
