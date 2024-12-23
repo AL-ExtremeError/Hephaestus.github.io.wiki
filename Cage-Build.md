@@ -27,7 +27,7 @@ To start you will need to use the 1220mm 2020 Aluminum Extrusions as the corner 
 
 * **Please Note: **At this point it does not have to be perfect. These can adjusted later when the cage is built and stable to stand on it's own.
 
-2. Insert T Slot Inside Corner Connectors on the bottom 600mm **2040** extrusions. These will come into play for the additional vertical extrusions added during the [Additional-Supports-&-Y-Axis-Build-Plate-Support](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Additional-Supports-&-Y-Axis-Build-Plate-Support)
+2. Insert T Slot Inside Corner Connectors on the bottom 600mm **2040** extrusions. These will come into play for the additional vertical extrusions added during the [Additional-Supports-&-Z-Axis-Build-Plate-Support](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Additional-Supports-&-Z-Axis-Build-Plate-Support)
 
 3. Continue to connect the other ends of the 600mm **2040** extrusions to a second 1220mm **2020** using the corner hardware brackets.
 
