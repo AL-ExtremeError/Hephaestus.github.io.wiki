@@ -29,7 +29,7 @@ To start you will need to use the 1220mm 2020 Aluminum Extrusions as the corner 
 
 2. Continue to connect the other ends of the 600mm **2040** extrusions to a second 1220mm **2020** using the corner hardware brackets.
 
-3.  Repeat these steps to build a second
+3.  Repeat these steps to build a second.
 
 ### **Parts Visual**
 
@@ -41,13 +41,17 @@ To start you will need to use the 1220mm 2020 Aluminum Extrusions as the corner 
 
 ***
 
-### Sides:
+### Front & Back:
 
-1. Connect two of the 600mm 2040 extrusions to one of the 1220mm extrusions (Front) using the corner hardware brackets. One 600mm 2040 extrusion at each end. At this point it does not have to be perfect. These can adjusted later when the cage is built and stable to stand on it's own.
-2. Continue to connect the other ends of the 600mm 2040 extrusions to the remaining 1220mm (Back) using the corner hardware brackets.
-* This would now be one of the sides of the cage which we can consider the left side
+1. **Bottom**: Connect one of the 600mm **2040** extrusions to the first 1220mm **2020** extrusion using the corner hardware brackets.
+2. **Top**: Connect one of the 600mm **2020** extrusions to the first 1220mm **2020** extrusion using the corner hardware brackets.
 
-3.  Repeat these steps to build the right side
+* **Please Note: **At this point it does not have to be perfect. These can adjusted later when the cage is built and stable to stand on it's own.
+
+3. Continue to connect the other ends of the 600mm extrusions to a second 1220mm **2020** using the corner hardware brackets.
+
+3.  Repeat these steps to build a second
+
 
 ## Optional:
 
