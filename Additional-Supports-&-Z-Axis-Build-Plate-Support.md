@@ -46,7 +46,7 @@ Install the 600mm **2020**extrusion and attach horizontally to the 600mm **2040*
 
 ### Corner Brackets
 * Additionally you can also print and add corner brackets to all inside corners:
-     * You can find the stl file I used within the "STL Files/Misc_Parts" directory within repository. 
-     * Direct Link: https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Misc_Parts/2020_Corner_Bracket.txt
+     * You can find the stl file I used on Printables.com
+          * Direct Link: https://www.printables.com/model/498755-2020-extrusion-corner-bracket
 
 ![image](https://github.com/user-attachments/assets/9c5cd2f6-d1b6-4ac3-ae03-88dc53f81748)
