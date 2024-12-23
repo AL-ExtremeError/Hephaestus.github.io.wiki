@@ -12,21 +12,34 @@ Below you will find the Cage build
 
 Parts Needed:
 
-Qty 4 - 1220mm 2020 Aluminum Extrusions
-Qty 4 - 600mm 2020 Aluminum Extrusions
-Qty 4 - 600mm 2040 Aluminum Extrusions
-Qty 16 - Aluminum Extrusion Hardware Brackets
+* Qty 4 - 1220mm **2020** Aluminum Extrusions
+* Qty 2 - 600mm **2020** Aluminum Extrusions
+* Qty 6 - 600mm **2040** Aluminum Extrusions
+* Qty 16 - Aluminum Extrusion Hardware Brackets
 
-To start you will need to use the 1220mm 2020 Aluminum Extrusions as the corner of the cage along with the 600mm Aluminum Extrusions to make the cage.
+***
 
-### Front & Back
+To start you will need to use the 1220mm 2020 Aluminum Extrusions as the corner of the cage along with the 600mm Aluminum Extrusions to form the cage.
 
-1. Connect two of the 600mm 2020 extrusions to the first 1220mm extrusion using the corner hardware brackets. One 600mm 2020 extrusion at each end. At this point it does not have to be perfect. These can adjusted later when the cage is built and stable to stand on it's own.
+### Left & Right Sides
 
-2. Continue to connect the other ends of the 600mm 2020 extrusions to a second 1220mm using the corner hardware brackets.
-* This would now be one side of the cage which we can consider the back
+1. Connect two of the 600mm **2040** extrusions to the first 1220mm **2020** extrusion using the corner hardware brackets. One 600mm **2040** extrusion at each end. 
 
-3.  Repeat these steps to build the front
+* **Please Note: **At this point it does not have to be perfect. These can adjusted later when the cage is built and stable to stand on it's own.
+
+2. Continue to connect the other ends of the 600mm **2040** extrusions to a second 1220mm **2020** using the corner hardware brackets.
+
+3.  Repeat these steps to build a second
+
+### **Parts Visual**
+
+![image](https://github.com/user-attachments/assets/6689c2a0-333c-41be-8247-a3057a385484)
+
+### **Parts Assembled**
+
+![image](https://github.com/user-attachments/assets/c2a56965-b4e0-4659-8f00-7f05fd057eaf)
+
+***
 
 ### Sides:
 
