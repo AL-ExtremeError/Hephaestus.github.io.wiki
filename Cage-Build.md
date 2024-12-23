@@ -28,6 +28,10 @@ To start you will need to use the 1220mm 2020 Aluminum Extrusions as the corner 
 * **Please Note: **At this point it does not have to be perfect. These can adjusted later when the cage is built and stable to stand on it's own.
 
 2. Insert T Slot Inside Corner Connectors on the bottom 600mm **2040** extrusions. These will come into play for the additional vertical extrusions added during the [Additional-Supports-&-Z-Axis-Build-Plate-Support](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Additional-Supports-&-Z-Axis-Build-Plate-Support)
+* They should be slid into the extrusion in this orientation:
+
+![image](https://github.com/user-attachments/assets/bfa80ce7-8fb0-4592-baf9-ab5ddb225329)
+
 
 3. Continue to connect the other ends of the 600mm **2040** extrusions to a second 1220mm **2020** using the corner hardware brackets.
 
@@ -46,13 +50,19 @@ To start you will need to use the 1220mm 2020 Aluminum Extrusions as the corner 
 ### Front & Back:
 
 1. **Bottom**: Connect one of the 600mm **2040** extrusions to one of the 1220mm **2020** extrusion sides you assembled above using the corner hardware brackets.
-2. **Top**: Connect one of the 600mm **2020** extrusions to the top of the 1220mm **2020** extrusion sides you assembled above using the corner hardware brackets.
+
+2. ### **Only for the rear part of the frame!** Insert T Slot Inside Corner Connectors on the bottom 600mm **2040** extrusions. These will come into play for the additional vertical extrusions added during the [Additional-Supports-&-Z-Axis-Build-Plate-Support](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Additional-Supports-&-Z-Axis-Build-Plate-Support)
+* They should be slid into the extrusion in this orientation:
+
+![image](https://github.com/user-attachments/assets/bfa80ce7-8fb0-4592-baf9-ab5ddb225329)
+
+3. **Top**: Connect one of the 600mm **2020** extrusions to the top of the 1220mm **2020** extrusion sides you assembled above using the corner hardware brackets.
 
 * **Please Note: **At this point it does not have to be perfect. These can adjusted later when the cage is built and stable to stand on it's own.
 
-3. Continue to connect the other ends of the 600mm extrusions to the second side you assembled above using the corner hardware brackets.
+4. Continue to connect the other ends of the 600mm extrusions to the second side you assembled above using the corner hardware brackets.
 
-3.  Repeat these steps to build the opposite side and complete a square cage.
+5.  Repeat these steps to build the opposite side and complete a square cage.
 
 ### **Parts Visual**
 
