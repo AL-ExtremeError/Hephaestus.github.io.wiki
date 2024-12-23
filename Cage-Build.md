@@ -63,15 +63,6 @@ To start you will need to use the 1220mm 2020 Aluminum Extrusions as the corner 
 
 ***
 
-### Assemble:
-
-
-
-## Optional:
-
-Once you have this basic cage built, you can now add feet to the corners as optional. These will help prevent the Aluminum Extrusions from scratching up the floor. You can find the stl file I used within the "STL Files/Misc_Parts" directory within repository. 
-* Direct link: https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Misc_Parts/Elegoo_Printer_Corner_Base_Feet.stl
-
 ## Adjustments:
 
 ### Bottom
@@ -93,4 +84,18 @@ Once you have this basic cage built, you can now add feet to the corners as opti
 
 ![image](https://github.com/user-attachments/assets/dd28bd42-95d8-47aa-972f-c2cea58ec352)
 
+***
+
+## Optional:
+
+* Once you have this basic cage built, you can now add feet to the corners as optional. These will help prevent the Aluminum Extrusions from scratching up the floor.
+     * You can find the stl file I used within the "STL Files/Misc_Parts" directory within repository. 
+     * Direct link: https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Misc_Parts/Elegoo_Printer_Corner_Base_Feet.stl
+
+![Hephaestus_Feet](https://github.com/user-attachments/assets/4f12f496-007a-4cda-8039-0cdbda8b143b)
+
+* Additionally you can also print and add corner brackets to all inside corners:
+![20241223_132854](https://github.com/user-attachments/assets/2d9283d1-23ca-43a5-837d-fa66fc12b34a)
+     * You can find the stl file I used within the "STL Files/Misc_Parts" directory within repository. 
+     * Direct Link: https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Misc_Parts/2020_Corner_Bracket.txt
 
