@@ -1,5 +1,8 @@
-On this page you will find the instruction to add the additional extrusions for supports as well as where you will attach the Z Axis 
+On this page you will find the instruction to add the additional extrusions for supports as well as where you will attach / anchor the Z Axis Slide Bar and Lead Screws.
 
+## Reusing Elegoo Z Axis Extrusions
+
+Using the Elegoo Z Axis Extrusions (2040 Aluminum Extrusions), Place one on each side of the cage 248mm From the inside front edge to the inside edge of the Elegoo Extrusion. Use T Slot Inside Corner Connectors
 
 
 
