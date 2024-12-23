@@ -8,6 +8,7 @@
 
 **Build Documentation**
 * [Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Build)
+* [Cage Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Cage-Build)
 
 **Media**
 
