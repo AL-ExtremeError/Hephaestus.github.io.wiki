@@ -21,11 +21,11 @@ Insert T Slot Inside Corner Connectors on the 600mm **2040** extrusion that will
 
 ![image](https://github.com/user-attachments/assets/524d53e5-2575-4ddb-8065-7a8c1098701a)
 
-Install the 600mm extrusion and attach horizontally to the vertical Elegoo Z Axis Extrusion. The measurement from inside bottom edge to inside extrusion edge should be 660mm. Attach to the sides using the Corner Hardware Brackets.
+Install the 600mm **2040** extrusion and attach horizontally to the vertical Elegoo Z Axis Extrusion. The measurement from inside bottom edge to inside extrusion edge should be 660mm. Attach to the sides using the Corner Hardware Brackets.
 
 ![image](https://github.com/user-attachments/assets/1b0006de-20f8-4475-8994-1cf365a5a6cf)
 
-Install a second 600mm extrusion 96mm above the one installed from above attaching to the sides using the Corner Hardware Brackets.
+Install a second 600mm **2040** extrusion 96mm above the one installed from above attaching to the sides using the Corner Hardware Brackets.
 
 ![image](https://github.com/user-attachments/assets/4b6b092f-b209-47b9-a237-b746a2ab829d)
 
@@ -39,6 +39,4 @@ Insert T Slot Inside Corner Connectors on the 600mm **2020** extrusion that will
 Install the 600mm **2020**extrusion and attach horizontally to the 600mm **2040** vertical extrusion. Attach to the sides using the Corner Hardware Brackets.
 
 ![image](https://github.com/user-attachments/assets/c602075c-9c5a-41cb-9349-249f5bc70485)
-
-
 
