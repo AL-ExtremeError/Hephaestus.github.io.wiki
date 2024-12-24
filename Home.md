@@ -13,6 +13,6 @@ This guide will provide information, walk-thru's and files for a CoreXY Conversi
 * [.stl Files](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-.stl-Files)
 
 **Build Documentation**
-* [Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Build)
+* [Software Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Build)
 
 **Media**
