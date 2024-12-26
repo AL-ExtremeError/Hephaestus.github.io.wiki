@@ -1,5 +1,3 @@
-**Wiki**
-
 **General Information**
 * [Materials & Cost](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Materials-&-Cost)
 * [Design & Dimensions](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Design-&-Dimensions)
