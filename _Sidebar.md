@@ -9,9 +9,10 @@
 * [Cage Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Cage-Build)
 * [Additional-Supports-&-Z-Axis-Build-Plate-Support](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Additional-Supports-&-Z-Axis-Build-Plate-Support)
 
-**[Home](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki)**
+***
 
-**[Links](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Links)**
+* **[Home](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki)**
+* **[Links](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Links)**
 
 
 
