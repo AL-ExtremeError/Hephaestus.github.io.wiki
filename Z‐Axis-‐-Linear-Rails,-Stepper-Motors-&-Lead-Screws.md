@@ -36,7 +36,7 @@ On this page you will find the instruction to attach / anchor the Z Axis Linear 
 ![image](https://github.com/user-attachments/assets/eaa290ab-fd9f-4a26-9b95-29b9b05d928c)
 
 
-## Attaching Linear Rails
+## Attaching Linear Rail Brackets
 
 * The linear rail brackets will be installed on either side of the Stepper Motors.
      * Qty 2 brackets on the bottom **Horizontal** extrusion. 
@@ -54,6 +54,12 @@ On this page you will find the instruction to attach / anchor the Z Axis Linear 
 * Repeat for the opposite side of the cage
 
 
+## Attaching Linear Rail Bars
+
+* Cut the rods down to the measured size between the linear rail brackets, appox 835mm.
+     * These do not have to be an exact cut as the only requirement is that it needs to be held within the brackets and able to be tightened within the bracket.
+
+![image](https://github.com/user-attachments/assets/afeea46f-1cac-4f81-802e-0653d3e2e51a)
 
 
 
