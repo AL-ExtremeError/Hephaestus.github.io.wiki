@@ -31,4 +31,11 @@ On this page you will find the instruction to attach / anchor the Build Plate.
 
 ![image](https://github.com/user-attachments/assets/cfb7b13a-ede3-4dfd-a2ac-5af73d72fd84)
 
+* Attach the entire bed plate assembly to the Linear Rail slide blocks.
+     * You may or may not need to print spacers. In the shot below, this build needed 6mm spacers for each slide block.
+          * The stl file provided in this documentation can be right sized within your slicer in order to meet the thickness needed.
+
+### Item of Note: The spacers also serve as a flat plane for the slide blocks to sit flush against the 2060 extrusion when attached and prevents the edges of the slide blocks from shifting it's edges into the extrusion slots. 
+
+![image](https://github.com/user-attachments/assets/fed75552-ec5a-4840-80ac-f45d458a6601)
 
