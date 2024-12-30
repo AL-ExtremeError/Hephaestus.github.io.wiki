@@ -39,3 +39,23 @@ On this page you will find the instruction to attach / anchor the Build Plate.
 
 ![image](https://github.com/user-attachments/assets/fed75552-ec5a-4840-80ac-f45d458a6601)
 
+## Result:
+
+![image](https://github.com/user-attachments/assets/ff6b3c96-298f-47df-ac37-722af8c8e7c1)
+
+***
+
+## Z-Axis Nut Blocks
+
+* Print out **two** of the Z-Axis Nut Block using the stl file found [here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Z%20Axis/Z_Axis_Nut_Block.stl)
+* After printing out the Z-Axis Nut Blocks, attach the lead screw nut to the blocks:
+
+![image](https://github.com/user-attachments/assets/a2afa0b6-408c-4a87-81cb-bcb19d847472)
+
+* Attach the blocks to the bed plate assembly between the two linear rails
+* You may need to print out spacer shims to align the blocks as straight as you can so the lead screws do not bend when the bed is on the way up or down.
+
+![image](https://github.com/user-attachments/assets/c34a0a2a-36c1-4a3e-a056-df4f66a11a8f)
+
+
+
