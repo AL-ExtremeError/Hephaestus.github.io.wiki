@@ -7,6 +7,10 @@ On this page you will find the instructions for the Y-Axis buildout.
 ### Printable Items
 
 * Qty 2 - Y-Axis Front Rod Holder; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Axis_Rod_Holder_Front_V2_11.2.2024.stl)
-* Qty 1 - Y-Axis Rear Rod Holder Left
-* Qty 1 - Y-Axis Rear Rod Holder Right
+* Qty 1 - Y-Axis Rear Rod Holder Right; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Axis_Rod_Holder_Rear_Left_V3_11.13.2024.stl)
+* Qty 1 - Y-Axis Rear Pulley Tensioner Left; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Pulley_Tensioner_Rear_Right.stl)
+* Qty 1 - Y-Axis Rear Pulley Holder Left; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Pulley_Wheel_Holder.stl)
+* Qty 2 - Y-Axis Front End Stops; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/End_Stops_Front_11.13.2024.stl)
+* Qty 2 - Y-Axis Carriage; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Axis_Carriage_V3_11.24.2024.stl)
+* Qty 4 - Y-Axis Height Setting Bar; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Axis_Rod_Setting_Bar.2024.stl)
 
