@@ -40,12 +40,21 @@ On this page you will find the instruction to attach / anchor the Z Axis Linear 
 
 * The linear rail brackets will be installed on either side of the Stepper Motors.
      * Qty 2 brackets on the bottom **Horizontal** extrusion. 
+          * Install the Frontal Sided Bracket 115mm from Inside edge of the cage to the first side edge of the linear rail bracket
+          * Install the Rear Sided Bracket 180mm from Inside edge of the cage to the first side edge of the linear rail bracket
      * Qty 2 brackets on the top **Horizontal** extrusion, third one up from the bottom 
+          * Install the Frontal Sided Bracket 115mm from Inside edge of the cage to the first side edge of the linear rail bracket
+          * Install the Rear Sided Bracket 180mm from Inside edge of the cage to the first side edge of the linear rail bracket
+
+![image](https://github.com/user-attachments/assets/041705d1-a9fb-42b9-9f8e-d7a1005e4f6b)
+
+![image](https://github.com/user-attachments/assets/cea59a55-0fc6-45d9-90ee-915cd79a66b9)
+
 
 * Repeat for the opposite side of the cage
 
 
-![image](https://github.com/user-attachments/assets/041705d1-a9fb-42b9-9f8e-d7a1005e4f6b)
+
 
 
 
