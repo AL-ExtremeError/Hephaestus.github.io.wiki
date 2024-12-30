@@ -2,7 +2,7 @@ Welcome to the Hephaestus Build Guide!
 
 This guide will provide information, walk-thru's and files for a CoreXY Conversion of an Elegoo Neptune 4 Max 3d Printer in which I call, Hephaestus.
 
-**Please Note:** Under Build Documentation, the links are listed in the order in which this build was done.
+**Please Note:** Under the Build Documentation section, the links are listed in the order in which this build was done.
 
 
 **General Information**
