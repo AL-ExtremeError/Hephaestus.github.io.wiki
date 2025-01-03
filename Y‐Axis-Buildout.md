@@ -14,3 +14,13 @@ On this page you will find the instructions for the Y-Axis buildout.
 * Qty 2 - Y-Axis Carriage; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Axis_Carriage_V3_11.24.2024.stl)
 * Qty 4 - Y-Axis Height Setting Bar; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Axis_Rod_Setting_Bar.2024.stl)
 
+***
+
+## Left Side Of Printer Y-Axis Build
+
+![image](https://github.com/user-attachments/assets/95e0719b-eb1a-4a57-a6e8-d743fdd3cf3f)
+
+## Right Side Of Printer Y-Axis Build
+
+
+
