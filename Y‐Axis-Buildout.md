@@ -18,6 +18,10 @@ On this page you will find the instructions for the Y-Axis buildout.
 
 ## Left Side Of Printer Y-Axis Build
 
+![image](https://github.com/user-attachments/assets/2313e8b3-5f27-46d1-be6b-96125ddd56f0)
+
+![image](https://github.com/user-attachments/assets/dd7fbf51-02fb-4b88-91fd-8d3baec28d5c)
+
 ![image](https://github.com/user-attachments/assets/22d3720f-d710-41d9-addc-6eca833fd67c)
 
 ## Right Side Of Printer Y-Axis Build
