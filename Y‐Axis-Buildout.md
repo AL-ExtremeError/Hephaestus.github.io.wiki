@@ -31,6 +31,9 @@ On this page you will find the instructions for the Y-Axis buildout.
 ![image](https://github.com/user-attachments/assets/fa1ae644-cd0b-420c-83f5-f34e03dadd0c)
 
 
+![image](https://github.com/user-attachments/assets/5840cfd9-cade-4267-a2d8-02851cf7e06b)
+
+
 
 
 
