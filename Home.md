@@ -15,7 +15,7 @@ This guide will provide information, walk-thru's and files for a CoreXY Conversi
 * [Software Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Build)
 * [Cage Build](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Cage-Build)
 * [Additional-Supports-&-Z-Axis-Build-Plate-Support](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Additional-Supports-&-Z-Axis-Build-Plate-Support)
-* [Linear-Rails,-Stepper-Motors-&-Lead-Screws](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Z%E2%80%90Axis-%E2%80%90-Linear-Rails,-Stepper-Motors-&-Lead-Screws)
+* [Z-Axis Linear-Rails,-Stepper-Motors-&-Lead-Screws](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Z%E2%80%90Axis-%E2%80%90-Linear-Rails,-Stepper-Motors-&-Lead-Screws)
 * [Bed Plate](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Bed-Plate)
 
 ***
