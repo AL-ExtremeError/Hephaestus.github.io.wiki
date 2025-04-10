@@ -34,10 +34,9 @@ On this page you will find the instructions for the Y-Axis buildout.
 
 ![image](https://github.com/user-attachments/assets/5cb42819-c2b1-43f7-b2a1-1b3d0e55a1d5)
 
-![Right_Side_Y_Axis_Carriage](https://github.com/user-attachments/assets/661c77ef-27c7-469e-98c1-ccd0f1b60f04)
-
 ![image](https://github.com/user-attachments/assets/fa1ae644-cd0b-420c-83f5-f34e03dadd0c)
 
+![Right_Side_Y_Axis_Carriage](https://github.com/user-attachments/assets/661c77ef-27c7-469e-98c1-ccd0f1b60f04)
 
 ![image](https://github.com/user-attachments/assets/5840cfd9-cade-4267-a2d8-02851cf7e06b)
 
