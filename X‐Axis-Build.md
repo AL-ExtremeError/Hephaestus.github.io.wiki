@@ -3,4 +3,13 @@ On this page you will find the instructions for the X-Axis build.
 Parts Needed:
 Qty 2 - 600mm Length 20mm Diameter Linear Steel Rods
 Printable Items
-Qty 2 - Y-Axis Front Rod Holder; STL File Found [Here](https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/Y%20Axis/Y_Axis_Rod_Holder_Front_V2_11.2.2024.stl)
+
+
+![X_Axis_Carriage_A](https://github.com/user-attachments/assets/44ce6bd5-f51b-43f2-88e5-d8c352bb9890)
+![X_Axis_Carriage_B](https://github.com/user-attachments/assets/d0acfc28-c317-4fb1-bd94-d5ffc78adc9c)
+![X_Axis_Bottom_Rail](https://github.com/user-attachments/assets/930e2b62-a42f-47f5-a1e7-594c2dc19c2c)
+![X_Axis_Bottom_Rail_Carriage](https://github.com/user-attachments/assets/105cf0e6-75ed-4507-a20c-5972abb7ed02)
+![X_Axis_Bottom_Rail_Carriage_B](https://github.com/user-attachments/assets/c724bb07-c8c1-49f9-9589-8a4b8d3df7b3)
+![X_Axis_Top_Rail](https://github.com/user-attachments/assets/baaf5432-7e02-406a-82af-a63c96d82313)
+![X_Axis_Top_Rail_Carriage](https://github.com/user-attachments/assets/62e5f378-5712-4e74-9188-d26a8f2d98f0)
+![X_Axis_Top_Rail_Carriage_B](https://github.com/user-attachments/assets/aaa0c5df-2b46-410f-adc3-e4d844140ae3)
