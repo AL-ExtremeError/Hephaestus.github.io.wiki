@@ -2,7 +2,7 @@ On this page you will find the instructions for the Y-Axis buildout.
 
 ## Parts Needed:
 
-* Qty 2 - 600mm Length 20mm Diameter Linear Steel Rods
+* Qty 2 - 600mm Length 20mm Diameter Linear Steel Rods _**(Please Note: You will need to cut the 1000mm down to 600mm if you purchased same as I did)**_
 
 ## Printable Items
 
@@ -17,6 +17,10 @@ On this page you will find the instructions for the Y-Axis buildout.
 ***
 
 ## Left Side Of Printer Y-Axis Build
+
+#### Y Axis Left Side Rod Holder
+
+Insert the dowel from the top hole thru the 2 Teethed pulleys
 
 ![image](https://github.com/user-attachments/assets/2313e8b3-5f27-46d1-be6b-96125ddd56f0)
 
