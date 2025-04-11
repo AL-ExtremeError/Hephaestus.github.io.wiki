@@ -18,3 +18,6 @@
 
 
 ## Tensioning
+
+![tensioning_Belt_X_Carriage](https://github.com/user-attachments/assets/70811766-3287-442c-9fee-791d35fa79ca)
+
