@@ -2,10 +2,12 @@ On this page you will find the instructions for the Stepper Motors, Belts & Tens
 
 ## Parts Needed:
 
-Qty 2 - Recovered Z Axis Stepper Motors from the Neptune 4 Max
+Qty 2 - Recovered X & Y Axis Stepper Motors from the Neptune 4 Max
 Qty 2 - Stepper Motor Mounting Bracket Alloy Steel L-Shape
 
 ## Printable Items
+
+X Carriage Belt Clip Shim (https://github.com/AL-ExtremeError/Hephaestus.github.io/blob/main/STL%20Files/X%20Axis%20Tool%20Head%20Carriage/X_Carriage_Belt_Clip_Shim.stl)
 
 ## Stepper Motors
 
