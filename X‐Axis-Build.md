@@ -4,6 +4,10 @@ On this page you will find the instructions for the X-Axis build.
 
 * Qty 2 - 600mm Length 20mm Diameter Linear Steel Rods _**(Please Note: You will need to cut the 1000mm down to 600mm if you purchased same as I did)**_
 * Qty 2 - LM20LUU Extra Long LM20UU Linear Ball Bearings,20mm Bore
+* Qty 2 - M4 Heated Inserts
+   * #### Optional Parts
+      * Qty 2 - M3 Heated Inserts
+      * Qty 1 - M5 Heated Inserts
 
 ## Printable Items
 
