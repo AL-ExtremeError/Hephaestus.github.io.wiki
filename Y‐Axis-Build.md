@@ -24,6 +24,8 @@ Insert the dowel from the top hole thru the 2 Teethed pulleys
 
 ![image](https://github.com/user-attachments/assets/2313e8b3-5f27-46d1-be6b-96125ddd56f0)
 
+Final outcome should look like the below screenshot:
+
 ![image](https://github.com/user-attachments/assets/dd7fbf51-02fb-4b88-91fd-8d3baec28d5c)
 
 #### Y Axis Left Side Carriage
