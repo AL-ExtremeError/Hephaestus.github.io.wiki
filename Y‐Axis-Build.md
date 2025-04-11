@@ -3,6 +3,14 @@ On this page you will find the instructions for the Y-Axis buildout.
 ## Parts Needed:
 
 * Qty 2 - 600mm Length 20mm Diameter Linear Steel Rods _**(Please Note: You will need to cut the 1000mm down to 600mm if you purchased same as I did)**_
+* Qty 2 - LM20LUU Extra Long LM20UU Linear Ball Bearings,20mm Bore
+* Qty 4 - 5mm x 25mm Dowels
+* Qty 6 - 20 Tooth Pulleys
+* Qty 2 - Toothless Pulleys
+* Qty 1 - M5 Heated Insert
+* Qty 1 - M5 x 50mm Screw
+* Qty 1 - M5 Lock Nut
+
 
 ## Printable Items
 
@@ -50,7 +58,7 @@ Insert the dowel from the top hole thru the 2 Teethed pulleys on the Pulley Hold
 ![image](https://github.com/user-attachments/assets/772139ae-e237-444f-afb6-e8234d728024)
 
 1. Add a M5 Heated Insert in the hole on the back of the housing
-1. Thread a 45mm or 50mm M5 screw thru the newly added heated insert
+1. Thread a M5 x 50mm screw thru the newly added heated insert
 1. Slip the screw thru the back hole of the Pulley Holder
 1. Attach a lock nut to the screw. This lock nut should be between the back of the Pulley Holder & the Pulleys
 
