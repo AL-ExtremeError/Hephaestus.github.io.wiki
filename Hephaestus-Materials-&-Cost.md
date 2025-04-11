@@ -108,4 +108,8 @@ The below totals:
   * **Cost:** $9.99 USD
   * **Link:** https://www.amazon.com/dp/B09372B2D1?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3
 
+* **Qty 1** - 400Pcs Threaded Inserts Heat Set Insert M2 M2.5 M3 M4 M5 M6 Metric Knurled Nuts Assortment Kit
+  * **Cost:** $13.99 USD
+  * **Link:** https://www.amazon.com/dp/B0CMTGKRDK?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_2
+
 
