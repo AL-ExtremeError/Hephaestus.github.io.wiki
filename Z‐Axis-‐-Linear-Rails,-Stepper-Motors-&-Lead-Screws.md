@@ -6,10 +6,7 @@ On this page you will find the instruction to attach / anchor the Z Axis Linear 
 
 * Qty 2 - 800mm Tr8x2 Lead Screw with T8 Brass Nut (Acme Thread, 2mm Pitch, 4 Starts, 8mm Lead)
 
-* Qty 2 - Existing Neptune 4 Max Z-Axis Stepper Motors W/ Existing Brackets
-
-
-***
+* **Qty 2 - Existing Neptune 4 Max Z-Axis Stepper Motors W/ Existing Brackets**
 
 ![image](https://github.com/user-attachments/assets/2629e8ba-e229-4dcb-8b22-826395bc2acf)
 
