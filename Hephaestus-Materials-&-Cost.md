@@ -98,4 +98,8 @@ The below totals:
   * **Cost:** $8.99 USD
   * **Link:** https://www.amazon.com/dp/B0C4F2LSNM?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1
 
+* **Qty 1** - 2 Pcs Stepper Motor Mounting Bracket Alloy Steel L-Shape
+  * **Cost:** $9.99 USD
+  * **Link:** https://www.amazon.com/dp/B09372B2D1?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3
+
 
