@@ -1,5 +1,11 @@
 ## Stepper Motors
 
+
+![Nema_17_Motor](https://github.com/user-attachments/assets/c0e5ac0c-b98e-42fc-b120-6bb753fa39a5)
+
+![Nema_17_Motor_Mounting](https://github.com/user-attachments/assets/f28356e3-cc16-4b53-afe9-60dc5c5bbd35)
+
+
 ## Belts
 
 ### Belt configuration for bottom Pulleys
