@@ -1,8 +1,12 @@
 On this page you will find the instructions for the X-Axis build.
 
-Parts Needed:
-Qty 2 - 600mm Length 20mm Diameter Linear Steel Rods
-Printable Items
+## Parts Needed:
+
+* Qty 2 - 600mm Length 20mm Diameter Linear Steel Rods
+* Qty 1 - 4 Pcs LM20LUU Extra Long LM20UU Linear Ball Bearings,20mm Bore
+
+## Printable Items
+
 
 
 ![X_Axis_Carriage_A](https://github.com/user-attachments/assets/44ce6bd5-f51b-43f2-88e5-d8c352bb9890)
