@@ -18,6 +18,8 @@ Attach the Nema 17 mount to the two stepper motors
 
 Attach the mount with stepper motors to the front of the printer frame on both the left & right side.
 
+### _**Please note: If you are trying to follow this exact configuration, The recovered Bed Plate Y Axis stepper motor (Slightly taller motor) should be mounted on the right and the recovered gantry X Axis motor should be mounted on the left**_
+
 ![Nema_17_Motor_Mounting](https://github.com/user-attachments/assets/f28356e3-cc16-4b53-afe9-60dc5c5bbd35)
 
 
