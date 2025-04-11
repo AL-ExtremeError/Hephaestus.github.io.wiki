@@ -3,7 +3,7 @@ On this page you will find the instructions for the Stepper Motors, Belts & Tens
 ## Parts Needed:
 
 Qty 2 - Recovered Z Axis Stepper Motors from the Neptune 4 Max
-Qty 2 - Stepper Motor Mounting Bracket Alloy Steel L-Shape (https://www.amazon.com/dp/B09372B2D1?ref_=ppx_hzsearch_conn_dt_b_fed_asin_title_3)
+Qty 2 - Stepper Motor Mounting Bracket Alloy Steel L-Shape
 
 ## Printable Items
 
