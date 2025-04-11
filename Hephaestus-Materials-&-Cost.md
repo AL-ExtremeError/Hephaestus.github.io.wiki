@@ -66,10 +66,16 @@ The below totals:
 
 ## **X,Y,Z Axis Components**
 
+
+**_Please Note: If ordering these exact rails, they will need to be cut to size. I originally bought these at this size based on best pricing._**
+
+**_Additionally: If you can find a good price or are willing to, you can but the exact dimensions needed. Qty 2 - 800mm & Qty 2 - 600mm_**
+
 * **Qty 4** - (2-Pack)VEVOR Linear Guide Set: SFC20 1000mm W/ SC20 Slide Blocks & Guide Supports
   * **Length:** 1000mm
   * **Cost:** $107.92 USD ($26.98 per pack of 2 x 4)
   * **Link:** https://www.temu.com/goods_snapshot.html?goods_id=601099626399470&title=Details&_x_sessn_id=k403exv9f5&refer_page_name=goods&refer_page_id=10032_1730492371654_zjbyg2htgj&refer_page_sn=10032
+
 
 * **Qty 1** - GT2 Timing Belt 6mm Width + 4pcs 20 Teeth 5mm Bore Timing Pulley Wheel + 4pcs Idler
   * **Length:** 5 Meters
