@@ -2,6 +2,7 @@
 * [Materials & Cost](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Materials-&-Cost)
 * [Design & Dimensions](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Hephaestus-Design-&-Dimensions)
 * [Links](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Links)
+* [Video Links](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Video-Links)
 
 
 **Build Documentation**
