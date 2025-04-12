@@ -14,13 +14,19 @@ On this page you will find the instructions for the Stepper Motors, Belts & Tens
 
 Attach the Nema 17 mount to the two stepper motors
 
-![Nema_17_Motor](https://github.com/user-attachments/assets/c0e5ac0c-b98e-42fc-b120-6bb753fa39a5)
+![image](https://github.com/user-attachments/assets/b34c9891-1861-4cdd-9261-a192c3685d67)
+
+When completed should look as the below:
+
+![image](https://github.com/user-attachments/assets/b608d5e9-1332-40ad-94f5-764b6eb25692)
+
 
 Attach the mount with stepper motors to the front of the printer frame on both the left & right side.
 
 ### _**Please note: If you are trying to follow this exact configuration, The recovered Bed Plate Y Axis stepper motor (Slightly taller motor) should be mounted on the right and the recovered gantry X Axis motor should be mounted on the left**_
 
-![Nema_17_Motor_Mounting](https://github.com/user-attachments/assets/f28356e3-cc16-4b53-afe9-60dc5c5bbd35)
+![image](https://github.com/user-attachments/assets/61247f7d-cab6-48e5-b78e-44cdca27c4ca)
+
 
 
 ## Belt Configurations
