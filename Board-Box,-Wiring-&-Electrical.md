@@ -18,10 +18,18 @@ On this page you will find the instructions for the Board Box, Wiring & Electric
 ## Warning!: Although the Main Board & Power Supply Box STL File is supplied here, the current configuration will not align properly with all holes on the main board or the power supply. I have not had the opportunity to redesign this part. Although you may be able to get away with using at least 2 screws per part to hold in place, Please print at your own risk & understanding.
 
 
-![Power_switch_placement](https://github.com/user-attachments/assets/734dcacc-d134-4ee1-91a7-5f3daa6182da)
+When facing the rear of the printer, attach to the center and the right vertical bars. Try to center between the top and bottom bars.
+
+This should give sufficient room for all of the wiring to reach and those that need movement to have flexibility to move with enough slack.
+
+![Power_switch_placement](https://github.com/user-attachments/assets/86df157c-7cad-4014-9bee-02d2db85bff2)
 
 
+See diagram below for placement of main board, bed plate heater driver & power supply
 
 ![mainboard_wiring](https://github.com/user-attachments/assets/38ff5cec-1064-41f0-bfe2-72a309f546cf)
+
+The cooling fan retrieved from the bottom cover of the Elegoo Neptune 4 Max donor will be placed within the slot on the cover. The fan should be set the same as original with the flow of air blowing in towards the main board.
+
 ![mainboard_cover](https://github.com/user-attachments/assets/e08ee32a-58ef-48b3-b111-752cb22d7adb)
 
