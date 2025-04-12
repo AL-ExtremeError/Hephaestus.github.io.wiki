@@ -2,7 +2,7 @@ Welcome to the Hephaestus Build Guide!
 
 <p align="center">
 <a href="https://youtube.com/shorts/SWLXf19VgqY?feature=share" target="_blank">
-  <img src="https://github.com/user-attachments/assets/df575f6c-2903-4c75-b771-a0d905b7094a" alt="Youtube Video"/>
+  <img src="https://github.com/user-attachments/assets/df575f6c-2903-4c75-b771-a0d905b7094a" alt="Youtube Video" height=400px/>
 </a>
 </p>
 
