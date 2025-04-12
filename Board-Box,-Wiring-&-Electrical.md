@@ -27,9 +27,12 @@ This should give sufficient room for all of the wiring to reach and those that n
 
 See diagram below for placement of main board, bed plate heater driver & power supply
 
-![mainboard_wiring](https://github.com/user-attachments/assets/38ff5cec-1064-41f0-bfe2-72a309f546cf)
+![mainboard_wiring_A](https://github.com/user-attachments/assets/39099c05-38ef-4c31-b28d-bf214f36889e)
+![mainboard_wiring](https://github.com/user-attachments/assets/2b76cb3e-dd9d-4e02-b114-ba6eeacf6c3e)
+
 
 The cooling fan retrieved from the bottom cover of the Elegoo Neptune 4 Max donor will be placed within the slot on the cover. The fan should be set the same as original with the flow of air blowing in towards the main board.
 
-![mainboard_cover](https://github.com/user-attachments/assets/e08ee32a-58ef-48b3-b111-752cb22d7adb)
+
+![mainboard_cover](https://github.com/user-attachments/assets/c1fb2834-e5ae-4172-bca9-3cdaa73e88bb)
 
