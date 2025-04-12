@@ -15,6 +15,7 @@
 * [Stepper Motors, Belts & Tensioning](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Stepper-Motors,-Belts-&-Tensioning)
 * [Print-Head-Tool-Mount](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Print-Head-%E2%80%90-Tool-Mount)
 * [Board Box, Wiring & Electrical](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/Board-Box,-Wiring-&-Electrical)
+* [LED Light Bar](https://github.com/AL-ExtremeError/Hephaestus.github.io/wiki/LED-Light-Bar)
 
 ***
 
