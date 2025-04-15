@@ -14,6 +14,11 @@ The below totals:
 * $746.39 USD W/ Printer(s)
 * $488.39 USD W/O Printers(s); If you have one already
 
+### _**Please Note: You will only need one Elegoo Neptune 4 Max Printer in totality to do this build.**_ 
+#### Why did I buy Two Broken Printers? 
+   * I bought two broken printers that would make one good one in order to either succeed or have spare parts for my original Neptune 4 Max that is in good working order since I did not know what the outcome would be. 
+   * I purchased these out of an abundance of caution to avoid not having any working printer should I have been unsuccessful. 
+
 ***
 
 ## **Printer:**
