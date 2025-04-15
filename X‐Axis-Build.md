@@ -6,7 +6,6 @@ On this page you will find the instructions for the X-Axis build.
 * Qty 2 - LM20LUU Extra Long LM20UU Linear Ball Bearings,20mm Bore
 * Qty 2 - M4 Heated Inserts
    * #### Optional Parts
-      * Qty 2 - M3 Heated Inserts
       * Qty 1 - M5 Heated Inserts
 
 ## Printable Items
@@ -23,11 +22,6 @@ On this page you will find the instructions for the X-Axis build.
 
 
 ![X_Axis_Carriage_A](https://github.com/user-attachments/assets/44ce6bd5-f51b-43f2-88e5-d8c352bb9890)
-
-* Optionally:
-   * Insert 2 x M3 Heated Inserts on the bottom holes. These would be for the Input Shaper / Accelerometer Sensor
-
-![X_Axis_Carriage_B](https://github.com/user-attachments/assets/d0acfc28-c317-4fb1-bd94-d5ffc78adc9c)
 
 Using one of the 600mm Rails, begin to slide thru the bottom hole on the Y Axis Carriage
 
