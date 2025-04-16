@@ -57,5 +57,24 @@ On this page you will find the instruction to attach / anchor the Build Plate.
 
 ![image](https://github.com/user-attachments/assets/c34a0a2a-36c1-4a3e-a056-df4f66a11a8f)
 
+## Optional: Replacing Replacing Bed Leveling Knobs With Lock Nuts and / or Silicone Springs
+
+Using the original M4 Bed Plate screws:
+* Run screw thru the first hole on the plate
+* Attach an M4 Lock Nut
+   * Repeat for remaining 5 holes
+
+![image](https://github.com/user-attachments/assets/453a869a-a70a-4d3c-a6be-99d82ad2f864)
+
+* Screw the Lock Nut all the way in order to prevent the screw from moving
+   * **Caution:** Try as best as possible to turn the screw vs turning the Lock Nut. The Under side of the Bed has many tiny connections to heat the bed. Injuring these connections could render your Bed non-functional
+
+![image](https://github.com/user-attachments/assets/5e36bd5c-2ee9-4039-bfb8-0b9ad806795e)
+
+Complete by:
+* Adding a Silicone spring
+* Anchoring to the Bed Plate
+
+![image](https://github.com/user-attachments/assets/fe9d372c-3e70-49b0-bbfa-de8be9088594)
 
 
