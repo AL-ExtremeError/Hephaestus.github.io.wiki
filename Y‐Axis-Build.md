@@ -68,6 +68,13 @@ Final outcome should look like the below screenshot:
 
 ![image](https://github.com/user-attachments/assets/fa1ae644-cd0b-420c-83f5-f34e03dadd0c)
 
+#### Alternately, you can use a M5 Hex Head Bolt & an M5 Heated Insert to use a Knob
+* Alternate Pulley Wheel Holder & Knob file found here
+   * Alternate Designed by [@Chaosstar68](https://www.reddit.com/user/chaosstar68/)
+
+![Pulley_Wheel_Holder_Alternate](https://github.com/user-attachments/assets/53818051-d0ce-40f9-b500-cac525d951f7)
+
+
 #### Y Axis Right Side Carriage
 
 1. Insert the LM20 Slider until fully thru. 
